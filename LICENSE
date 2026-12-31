@@ -1,0 +1,20 @@
+Copyright (c) 2026 Sattarov Shaxriyor. All rights reserved.
+
+You may download the Snow Penguin app from this repository and use it free of
+charge, at home and at work.
+
+The source code is published so that anyone can read it, see what the app does
+and build a copy for their own use. No part of the source code, artwork or
+texts may be copied into other products, distributed in modified form,
+sublicensed or sold without the prior written permission of the copyright
+holder.
+
+Third-party parts keep their own licences, printed in snowy/licences. Qt and
+Qt for Python are used under the GNU Lesser General Public License, version 3.
+Nothing in this licence limits your rights under it: you may replace those
+libraries with a modified version, and reverse engineer the app to debug such
+modifications.
+
+The app is provided "as is", without warranty of any kind, express or implied.
+To the extent permitted by law, the copyright holder is not liable for any
+damage arising from its use.
