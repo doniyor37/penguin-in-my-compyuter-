@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="64" viewBox="0 0 290 64" role="img" aria-label="Скачать для Windows">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B7AC6"/><stop offset="1" stop-color="#214A8A"/></linearGradient></defs>
+  <rect x="2" y="10" width="286" height="52" rx="14" fill="url(#b)"/>
+  <path d="M2 25V22C2 13 8 7 17 7.4C46 3 75 5 104 4.4S168 6 197 4.6S255 4 273 7.4C282 7 288 13 288 22V27C288 31 281 31 280 26.500C279 19 269 18 262 16.500C215 14.500 180 18 145 15.500S70 17.500 46 15.500C18 16.500 13 17 11 22.500C9.500 28 3 29 2 25Z" fill="#FAFCFF" stroke="#B9CDEB" stroke-width="1.2"/>
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 26V42M29 35.500L36 42.500L43 35.500"/><path d="M27 49H45"/></g>
+  <text x="58" y="45" fill="#fff" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="600">Скачать для Windows</text>
+</svg>

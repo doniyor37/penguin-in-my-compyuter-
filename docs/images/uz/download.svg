@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="64" viewBox="0 0 345 64" role="img" aria-label="Windows uchun yuklab olish">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B7AC6"/><stop offset="1" stop-color="#214A8A"/></linearGradient></defs>
+  <rect x="2" y="10" width="341" height="52" rx="14" fill="url(#b)"/>
+  <path d="M2 25V22C2 13 8 7 17 7.4C55 3 90 5 124 4.4S200 6 235 4.6S304 4 328 7.4C337 7 343 13 343 22V27C343 31 336 31 335 26.500C334 19 324 18 317 16.500C255 14.500 214 18 172 15.500S83 17.500 55 15.500C18 16.500 13 17 11 22.500C9.500 28 3 29 2 25Z" fill="#FAFCFF" stroke="#B9CDEB" stroke-width="1.2"/>
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 26V42M29 35.500L36 42.500L43 35.500"/><path d="M27 49H45"/></g>
+  <text x="58" y="45" fill="#fff" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="600">Windows uchun yuklab olish</text>
+</svg>

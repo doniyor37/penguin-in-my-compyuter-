@@ -1,0 +1,40 @@
+THIRD-PARTY SOFTWARE
+
+1. Qt 6.7.2 and Qt for Python 6.7.2 (PySide6, Shiboken6)
+Copyright (C) The Qt Company Ltd. and other contributors.
+Used under the GNU Lesser General Public License, version 3 (LGPLv3).
+This app uses the Qt libraries unmodified. They are separate DLL files next
+to the app's own code and can be replaced with a compatible build. The
+LGPLv3 and the GPLv3 are printed in full below.
+Source code:
+  https://download.qt.io/official_releases/qt/6.7/6.7.2/
+  https://download.qt.io/official_releases/QtForPython/pyside6/
+
+Qt modules in this app: Core, GUI, Widgets.
+They contain third-party code under these licences:
+  Apache License 2.0      MimeType definitions, BLAKE2, Vulkan API registry
+  BSD licences            double-conversion, easing equations, PCRE2, KWin,
+                          extra-cmake-modules, SHA algorithms, Adobe Glyph
+                          List, IAccessible2, libjpeg-turbo, smooth scaling
+                          algorithm
+  Creative Commons Zero   SHA-3, SipHash
+  FreeType licence        FreeType
+  libpng licence          libpng
+  MIT licence             TinyCBOR, forkfd, HarfBuzz, MD4C, Pixman, OpenGL
+                          headers, D3D12 and Vulkan memory allocators,
+                          WebGradients
+  Unicode licences        Unicode Character Database, CLDR
+  zlib licence            zlib
+  Others                  sRGB profile (ICC), Wintab API (LCS/Telegraphics)
+The full texts are at https://doc.qt.io/qt-6.7/licenses-used-in-qt.html
+
+2. Python 3.12
+Copyright (C) 2001 Python Software Foundation. All rights reserved.
+Used under the PSF licence, printed below.
+
+3. PyInstaller bootloader
+Copyright (C) PyInstaller Development Team.
+GPLv2 or later, with an exception that allows any app to be shipped with it.
+
+4. Microsoft Visual C++ runtime
+Copyright (C) Microsoft Corporation.
