@@ -71,7 +71,8 @@ class Play:
                 return "prop", self.basket
             if self.t > 3 and abs(x - self.X(gifts.CHEST_U)) < 14 and self._rim() - 9 < y < self.shelf + 1:
                 return "chest", None
-        if 72 < (x - self.tree_x) * self.d < FAR_U + 40 and -self.ground.height(x) - 2 < y < -4:
+        if -self.ground.height(x) - 2 < y < -4 and (
+                self.collect_snow or 72 < (x - self.tree_x) * self.d < FAR_U + 40):
             return "snow", None
         return None
 

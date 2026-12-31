@@ -32,7 +32,8 @@ from lang import tr
 from overlay import LEVELS, LIVELY, Overlay
 from watch import Watch
 
-DEFAULTS = {"snow": "light", "tree": True, "penguin": True, "windows": True, "touch": True, "side": "right",
+DEFAULTS = {"snow": "light", "tree": True, "penguin": True, "windows": True, "touch": True,
+            "collect_snow": True, "side": "right",
             "lang": "auto", "greeted": False}
 SCAN = 0.25              # oynalar tartibi shuncha soniyada bir tekshiriladi
 
@@ -259,6 +260,7 @@ class App:
         switch(tr("penguin"), self.settings["penguin"], self.set_penguin)
         switch(tr("windows"), self.settings["windows"], self.set_windows)
         switch(tr("touch"), self.settings["touch"], lambda on: self.save("touch", on))
+        switch(tr("collect_snow"), self.settings["collect_snow"], self.set_collect_snow)
         menu.addSeparator()
         menu.addAction(tr("again")).triggered.connect(self.again)
         menu.addAction(tr("clear")).triggered.connect(lambda: [o.clear() for o in self.overlays])
@@ -346,6 +348,12 @@ class App:
     def set_windows(self, on):
         self.save("windows", on)
         self.wake()
+
+    def set_collect_snow(self, on):
+        self.save("collect_snow", on)
+        for stage in self.stages:
+            if stage.scene:
+                stage.scene.collect_snow = on
 
     def set_startup(self, on):
         if on != startup.enabled():                          # menyu holatni yangilaganda qayta yozilmasin

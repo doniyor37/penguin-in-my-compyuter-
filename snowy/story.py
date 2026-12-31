@@ -30,9 +30,10 @@ LIFE = 7 * 60               # qor bola shuncha turadi (sekund), keyin yangisi ya
 
 
 class Scene(Play):
-    def __init__(self, tree_x, inward, ground, delay=2.6, seed=None, tree=True):
+    def __init__(self, tree_x, inward, ground, delay=2.6, seed=None, tree=True, collect_snow=True):
         self.rnd = random.Random(seed)
         self.tree_x, self.d, self.ground, self.tree = tree_x, inward, ground, tree
+        self.collect_snow = collect_snow
         self.shelf = 3.0 - ground.height(tree_x)  # sovg'alar turgan sath
         self.t = 0.0
         self.pose = art.Pose()

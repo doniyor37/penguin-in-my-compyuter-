@@ -19,6 +19,7 @@ _TEXT = {
     "penguin": ("Pingvincha qor bola yasasin", "Пингвинёнок лепит снеговика", "Penguin builds a snowman"),
     "windows": ("Oynalarda qor yig'ilsin", "Снег ложится на окна", "Snow settles on windows"),
     "touch": ("Sichqoncha bilan o'ynash", "Играть мышкой", "Play with the mouse"),
+    "collect_snow": ("Qorni dumaloq qilib yig'ish", "Собирать снег в снежок", "Roll fallen snow into a snowball"),
     "again": ("Qor bolani qaytadan yasash", "Слепить снеговика заново", "Build the snowman again"),
     "clear": ("Yig'ilgan qorni tozalash", "Убрать накопившийся снег", "Clear the settled snow"),
     "language": ("Til", "Язык", "Language"),

@@ -419,7 +419,8 @@ class Stage:
     def set_penguin(self, on):
         delay = max(0.3, 2.9 - self.t)
         self.scene = story.Scene(self.tree_x, self.inward, self.o.ground, delay,
-                                 tree=self.o.settings["tree"]) if on else None
+                                 tree=self.o.settings["tree"],
+                                 collect_snow=self.o.settings["collect_snow"]) if on else None
         self._hold = 0
         self._draw_actors()
         self.show_parts()
