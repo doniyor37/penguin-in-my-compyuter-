@@ -8,6 +8,8 @@ press() - tugma bosildi, release() - qo'yib yuborildi. Kursor joyi har kadrda `m
 """
 import math
 
+import singing
+
 from PySide6.QtGui import QColor
 
 import art_actors as art
@@ -48,6 +50,7 @@ class Play:
         self.dizzy = 0.0
         self.peep, self.lid_until = False, 0.0
         self._pokes, self._deck, self._teased = [], [], 0
+        self._last_penguin_click = -10.0
         self._rub_x, self._rub_way, self._rub_path, self._rub_turns, self._fond = None, 0, 0.0, [], 0.0
 
     # ---------------------------------------------------------------- nimani ushlasa bo'ladi
@@ -140,7 +143,13 @@ class Play:
 
     def _click(self, h):
         if h.kind == "penguin":
-            self._poke()
+            if self.t - self._last_penguin_click <= 0.48:
+                self._last_penguin_click = -10.0
+                singing.play()
+                self._replan(self._dance())
+            else:
+                self._last_penguin_click = self.t
+                self._poke()
         elif h.kind in ("man", "part"):
             self._tease()
         elif h.kind == "chest":
